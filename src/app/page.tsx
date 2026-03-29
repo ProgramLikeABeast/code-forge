@@ -1,7 +1,9 @@
+import { Button } from "@/components/ui/button";
+
 const X = () => {
   return (
     <div className = "font-medium">
-      <h1>Hello World</h1>
+      <Button variant = "purple">Click me</Button>
     </div>
   );
 };
